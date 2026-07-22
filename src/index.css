@@ -8,6 +8,13 @@
   --color-radio-bg-focused: #2a2f3d;
   --color-radio-text: #fff;
   --color-radio-text-disabled: #6d7e9c;
+  --color-checkbox-border: #b3c8ee;
+  --color-checkbox-fill-selected: #59baff;
+  --color-checkbox-border-disabled: #6d7e9c;
+  --color-checkbox-bg-hovered: #1e2537;
+  --color-checkbox-bg-focused: #2a2f3d;
+  --color-checkbox-text: #fff;
+  --color-checkbox-text-disabled: #6d7e9c;
 }
 :root {
   --text: #6b6375;
